@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://liranraz99-netizen.github.io/razore-construction-waste/sitemap.xml
+Sitemap: https://liranraz99-netizen.github.io/razore-construction-waste/image-sitemap.xml
